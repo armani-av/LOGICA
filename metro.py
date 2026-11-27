@@ -3,10 +3,6 @@ import argparse
 from pathlib import Path
 import unicodedata
 
-import matplotlib
-matplotlib.use('Agg')
-import matplotlib.pyplot as plt
-from matplotlib.lines import Line2D
 import networkx as nx
 
 from datos import LINEAS, COLORES
@@ -71,6 +67,11 @@ def resumen(grafo):
 
 def dibujar(grafo, ruta, carpeta):
     """El dibujo topológico es determinista; no representa distancias reales."""
+    import matplotlib
+    matplotlib.use('Agg')
+    import matplotlib.pyplot as plt
+    from matplotlib.lines import Line2D
+
     posiciones = nx.spring_layout(grafo, seed=42, iterations=400, method='force')
     fig, ax = plt.subplots(figsize=(24, 20), facecolor='#faf9f5')
     ax.set_facecolor('#faf9f5')

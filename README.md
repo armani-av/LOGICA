@@ -2,6 +2,8 @@
 
 Proyecto de Lógica Matemática y Matemáticas Discretas. Modela las 12 líneas del Metro de la Ciudad de México mediante un grafo en Python con **NetworkX** y lo visualiza con **Matplotlib**.
 
+La actividad [Aplicación de búsqueda de caminos al grafo del Metro](BUSQUEDA.md) incluye los objetivos, el programa en Python y un ejemplo de ruta con transbordo.
+
 ## Notebook de clase
 
 [Abrir el notebook: matriz de adyacencia y Dijkstra](metro_dijkstra.ipynb).
